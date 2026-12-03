@@ -12,6 +12,7 @@ const memory = {
   w: 360,
   h: 360
 };
+
 const girlPos={x:870,y:550,w:200,h:100};
 const door={cx:822,yBottom:459,width:22,height:36};
 let lighthouseImg=null, girlImg=null;

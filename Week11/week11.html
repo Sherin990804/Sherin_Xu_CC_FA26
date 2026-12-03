@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Into the Ocean — Memories in the Light</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/ml5@1.4.0/dist/ml5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tone@14.8.49/build/Tone.js"></script>
+  <script src="week11_class.js" defer></script>
+  <script src="ocean_call.js" defer></script>
+  <script src="week11_1.js" defer></script>
+</head>
+<body>
+  <main>
+    <div id="canvas-wrap">
+      <div id="sketch-holder" aria-label="Animated ocean and lighthouse"></div>
+      <div id="ui-overlay">
+        <div class="control-row">
+          <button id="vision-toggle" type="button" aria-label="Toggle pixel portrait"
+                  aria-describedby="vision-note" aria-pressed="false">V</button>
+          <p id="vision-note">Press V to let the lighthouse reveal your pixel portrait in the dark.</p>
+        </div>
+        <div class="control-row">
+          <a href="../../index.html" class="circle-button" aria-label="Back to landing page">B</a>
+          <p>Back to landing page</p>
+        </div>
+        <form id="ocean-call" aria-label="Send a whale call">
+          <input id="call-message" aria-label="A message to the ocean"
+                 placeholder="A message to the ocean…" maxlength="64" autocomplete="off">
+          <button type="submit">Send Call</button>
+          <button id="call-mute" type="button" aria-pressed="false">Mute</button>
+        </form>
+        <p id="camera-status" role="status"></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
